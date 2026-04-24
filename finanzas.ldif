@@ -1,0 +1,3 @@
+dn: ou=Finanzas,dc=localdomain
+objectClass: organizationalUnit
+ou: Finanzas

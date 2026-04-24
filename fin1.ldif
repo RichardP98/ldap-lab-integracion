@@ -1,0 +1,15 @@
+dn: uid=Fin1,ou=Finanzas,dc=localdomain
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Fin1
+sn: Uno
+uid: Fin1
+uidNumber: 2001
+gidNumber: 2001
+homeDirectory: /home/Fin1
+loginShell: /bin/bash
+userPassword: 123456
